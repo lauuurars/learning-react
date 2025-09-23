@@ -9,8 +9,8 @@ function PropsPage() {
     };
 
     return (
-        <div id="props-page-container">
-            <h1>Página de Props</h1>
+        <div id="props-page-container" className=" bg-violet-800 p-3 rounded-2xl shadow-2xl hover:bg-purple-950 hover:scale-105 transition-all">
+            <h1 className="text-2xl font-bold">Página de Props</h1>
             <UserCard 
                 userToShow={user} 
                 hide={false}

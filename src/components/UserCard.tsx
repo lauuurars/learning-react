@@ -10,8 +10,7 @@ function UserCard({
     return (
         <div id="user-card">
             <h2>{userToShow.username}</h2>
-            <h2>{userToShow.email}</h2>
-            <p>{hide}</p>
+            {hide && <h2>{userToShow.email}</h2>}
         </div>
     );
 }
